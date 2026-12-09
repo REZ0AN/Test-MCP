@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — QbitKode</title>
+  <meta name="description" content="Engineering notes from QbitKode on cloud, AI, and software delivery." />
+  <style>
+    :root { --bg: #07050d; --panel: rgba(255,255,255,0.03); --border: rgba(168,85,247,0.18); --purple: #a855f7; --purple-soft: #c084fc; --violet: #7c3aed; --text: #e9e5f5; --muted: #9d96b3; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: radial-gradient(1000px 600px at 80% -10%, #2a1459 0%, transparent 60%), var(--bg); color: var(--text); line-height: 1.6; min-height: 100vh; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1000px, 92%); margin: 0 auto; }
+    header { border-bottom: 1px solid var(--border); background: rgba(7,5,13,0.7); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 10; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .logo { font-weight: 800; font-size: 1.3rem; }
+    .logo span { color: var(--purple); }
+    nav a { color: var(--muted); margin-left: 24px; font-size: .95rem; transition: color .25s; }
+    nav a:hover, nav a.active { color: var(--purple-soft); }
+    .hero { padding: 90px 0 50px; }
+    .eyebrow { color: var(--purple); font-size: .85rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; letter-spacing: -0.03em; margin: 12px 0 14px; }
+    .sub { color: var(--muted); max-width: 620px; }
+    .posts { display: grid; gap: 22px; padding-bottom: 110px; }
+    .post { padding: 30px; border-radius: 20px; background: var(--panel); border: 1px solid var(--border); transition: transform .35s, border-color .35s, box-shadow .35s; }
+    .post:hover { transform: translateY(-4px); border-color: rgba(168,85,247,.5); box-shadow: 0 20px 50px rgba(124,58,237,.18); }
+    .meta { color: var(--purple-soft); font-size: .85rem; margin-bottom: 8px; }
+    .post h2 { font-size: 1.4rem; margin-bottom: 10px; }
+    .post p { color: var(--muted); }
+    .read { display: inline-block; margin-top: 14px; color: var(--purple-soft); font-weight: 600; font-size: .95rem; }
+    footer { border-top: 1px solid var(--border); padding: 36px 0; color: var(--muted); font-size: .9rem; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+    .post { animation: fadeUp .7s ease both; }
+    .post:nth-child(2) { animation-delay: .1s; }
+    .post:nth-child(3) { animation-delay: .2s; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">Qbit<span>Kode</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="case-study.html">Case Studies</a>
+        <a href="blog.html" class="active">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <span class="eyebrow">Blog</span>
+      <h1>Notes from the engineering floor.</h1>
+      <p class="sub">Practical writing on cloud infrastructure, applied AI, and shipping software that holds up in production.</p>
+    </div>
+
+    <div class="posts">
+      <article class="post">
+        <div class="meta">Cloud &amp; DevOps · Sample post</div>
+        <h2>Five checks before you move a service to Kubernetes</h2>
+        <p>Resource limits, health probes, secrets handling, rollback plans, and observability. A short checklist we use before any production move.</p>
+        <a href="#" class="read">Read more →</a>
+      </article>
+      <article class="post">
+        <div class="meta">Applied AI · Sample post</div>
+        <h2>Guardrails for retrieval-augmented assistants</h2>
+        <p>How we scope data access, validate answers against sources, and keep token costs predictable in internal assistants.</p>
+        <a href="#" class="read">Read more →</a>
+      </article>
+      <article class="post">
+        <div class="meta">Security · Sample post</div>
+        <h2>Stop committing .env files: a practical fix</h2>
+        <p>Why secrets end up in Git history, how to rotate them, and how to set up pre-commit scanning so it does not happen again.</p>
+        <a href="#" class="read">Read more →</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">© QbitKode. All rights reserved. · hello@qbitkode.com</div>
+  </footer>
+</body>
+</html>

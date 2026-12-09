@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Studies — QbitKode</title>
+  <meta name="description" content="How QbitKode helped teams ship, scale, and secure their software." />
+  <style>
+    :root { --bg: #07050d; --panel: rgba(255,255,255,0.03); --border: rgba(168,85,247,0.18); --purple: #a855f7; --purple-soft: #c084fc; --violet: #7c3aed; --text: #e9e5f5; --muted: #9d96b3; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: radial-gradient(1000px 600px at 80% -10%, #2a1459 0%, transparent 60%), var(--bg); color: var(--text); line-height: 1.6; min-height: 100vh; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1000px, 92%); margin: 0 auto; }
+    header { border-bottom: 1px solid var(--border); background: rgba(7,5,13,0.7); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 10; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .logo { font-weight: 800; font-size: 1.3rem; }
+    .logo span { color: var(--purple); }
+    nav a { color: var(--muted); margin-left: 24px; font-size: .95rem; transition: color .25s; }
+    nav a:hover, nav a.active { color: var(--purple-soft); }
+    .hero { padding: 90px 0 50px; }
+    .eyebrow { color: var(--purple); font-size: .85rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; letter-spacing: -0.03em; margin: 12px 0 14px; }
+    .sub { color: var(--muted); max-width: 620px; }
+    .case { padding: 36px; border-radius: 24px; background: var(--panel); border: 1px solid var(--border); margin-bottom: 26px; transition: border-color .35s, box-shadow .35s; animation: fadeUp .8s ease both; }
+    .case:hover { border-color: rgba(168,85,247,.5); box-shadow: 0 20px 50px rgba(124,58,237,.18); }
+    .tag { display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: .8rem; border: 1px solid var(--border); color: var(--purple-soft); margin-bottom: 14px; }
+    .case h2 { font-size: 1.6rem; margin-bottom: 10px; }
+    .case h3 { font-size: .9rem; color: var(--purple); text-transform: uppercase; letter-spacing: .1em; margin: 18px 0 6px; }
+    .case p { color: var(--muted); }
+    .results { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-top: 22px; }
+    .result { padding: 18px; border-radius: 16px; background: rgba(168,85,247,.07); border: 1px solid var(--border); text-align: center; }
+    .result .num { font-size: 1.8rem; font-weight: 800; color: var(--purple-soft); }
+    .result .label { color: var(--muted); font-size: .85rem; }
+    .cs-note { color: var(--muted); font-size: .8rem; margin-top: 18px; }
+    footer { border-top: 1px solid var(--border); padding: 36px 0; color: var(--muted); font-size: .9rem; margin-top: 60px; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+    .case:nth-of-type(2) { animation-delay: .15s; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">Qbit<span>Kode</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="case-study.html" class="active">Case Studies</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <span class="eyebrow">Case studies</span>
+      <h1>Outcomes, not just deliverables.</h1>
+      <p class="sub">Sample engagements showing the problem, the approach, and the measurable result. Replace with real client work before publishing.</p>
+    </div>
+
+    <article class="case">
+      <span class="tag">Cloud &amp; DevOps</span>
+      <h2>Reducing release time for a fintech platform</h2>
+      <h3>Challenge</h3>
+      <p>Manual deployments took most of a day and caused frequent rollbacks.</p>
+      <h3>Approach</h3>
+      <p>Infrastructure as code, automated CI/CD pipelines, and staged rollouts with automated health checks.</p>
+      <div class="results">
+        <div class="result"><div class="num">-80%</div><div class="label">Deployment time</div></div>
+        <div class="result"><div class="num">Daily</div><div class="label">Release cadence</div></div>
+        <div class="result"><div class="num">-60%</div><div class="label">Rollbacks</div></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <span class="tag">Applied AI</span>
+      <h2>An internal knowledge assistant for support teams</h2>
+      <h3>Challenge</h3>
+      <p>Agents spent long minutes searching scattered documentation for each ticket.</p>
+      <h3>Approach</h3>
+      <p>A retrieval-augmented assistant with source citations, access controls per team, and cost limits per query.</p>
+      <div class="results">
+        <div class="result"><div class="num">-40%</div><div class="label">Time to answer</div></div>
+        <div class="result"><div class="num">Cited</div><div class="label">Every answer sourced</div></div>
+      </div>
+    </article>
+
+    <p class="cs-note">Figures above are sample values for layout purposes only.</p>
+  </main>
+
+  <footer>
+    <div class="container">© QbitKode. All rights reserved. · hello@qbitkode.com</div>
+  </footer>
+</body>
+</html>
